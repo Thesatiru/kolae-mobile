@@ -101,7 +101,21 @@ O APK da entrega é a **v1.0.0** (tag `v1.0.0`, `versionCode` 1). Para cada APK 
 2. **`version`** no `app.config.ts` e no `package.json` (sempre iguais), pelo
    [SemVer](https://semver.org/lang/pt-BR/): correção `1.0.1`, funcionalidade nova `1.1.0`.
 3. Mova as notas de `changelog/` para uma seção nova do `CHANGELOG.md`, gere o APK, crie a tag
-   `vX.Y.Z` e a release no GitHub com o texto dessa seção (e o APK anexado ou o link da página
-   de download).
+   `vX.Y.Z` e a release no GitHub com o texto dessa seção.
+4. **Anexe o APK à release com o nome exato `kolae.apk`** (renomeie o arquivo que o EAS baixa;
+   na release, arraste para "Attach binaries"). A página de download
+   (<https://thesatiru.github.io/kolae-mobile/>) aponta para
+   `releases/latest/download/kolae.apk`: com outro nome, o botão fica "APK em breve". Não edite
+   a página: versão, tamanho, data e SHA-256 vêm da release sozinhos.
 
 Assim, o rodapé de Configurações ("Kolae 1.0.1") diz qual APK cada pessoa tem instalado.
+
+## Página de download
+
+- Arquivos em `site/` (o `index.html` e o símbolo e o ícone em `site/img/`), publicados pelo
+  workflow `.github/workflows/pages.yml` a cada mudança na `main`.
+- **Uma vez só:** em Settings › Pages, escolher **GitHub Actions** como fonte (quem administra o
+  repositório). Depois, Actions › "Página de download" › *Run workflow* publica a primeira vez.
+- O APK **nunca** vai para o Git (é grande e o GitHub recusa arquivos acima de 100 MB): só na
+  release, como `kolae.apk`.
+- Para testar a página no computador: `npx http-server site` e abrir o endereço que ele mostrar.

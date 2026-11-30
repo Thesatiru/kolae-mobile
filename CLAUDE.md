@@ -240,6 +240,9 @@ CHANGELOG.md                 histórico das versões lançadas (Keep a Changelog
 LICENSE                      todos os direitos reservados (João e Rafael); package.json UNLICENSED
 docs/apk.md                  gerar o APK, testar pelo 4G e lançar uma versão
 docs/img/                    prints do README
+site/                        página de download (GitHub Pages, .github/workflows/pages.yml); o
+                             texto descreve só o que o app faz de verdade; o APK fica na release
+                             como kolae.apk e a página lê versão, tamanho e SHA-256 da API do GitHub
 ```
 
 ## Regras do código
@@ -288,11 +291,14 @@ Congelamento passou (21/11): até a entrega (28/11), só correções. Para lanç
    quadra, agenda e menu (24/11). Faltam a **Pesquisar** e o **chat real** (o print de 24/11
    tinha o aviso "Prévia", de um build com `MOCK_CHAT=true`); ao chegarem, entram numa linha
    nova da grade do README.
-4. **APK final v1.0.0** (`versionCode` 1) pelo EAS, com a chave do Maps; o João vai publicar
-   numa **página de download** no site. Anotar aqui qual conta Expo compila e o SHA-1 da
-   keystore (a chave do Maps depende dele). Depois: link da página no README e na release.
-5. **Tag `v1.0.0` e release no GitHub**, depois do merge da `release/v1.0.0`, com o texto da
-   seção 1.0.0 do `CHANGELOG.md`.
+4. **APK final v1.0.0** (`versionCode` 1) pelo EAS, com a chave do Maps. **Só a conta Expo
+   `satiru` (Rafael) compila**: a `slengm4n` (João) recebe "Entity not authorized" no projeto
+   `8c448852...`. Para o João compilar, o Rafael precisa passar o projeto para uma organização e
+   convidá-lo (aí muda o `owner`). Anotar aqui o SHA-1 da keystore (a chave do Maps depende dele).
+5. **Release v1.0.0** (tag já criada em 24/11, release publicada): anexar o APK como
+   **`kolae.apk`** para a página de download liberar o botão.
+6. **Página de download** (`site/`, GitHub Pages, branch `feat/download-page`): ativar o Pages
+   em Settings › Pages › GitHub Actions (Rafael) e completar o nome e o GitHub do Kaue na equipe.
 
 Depois da entrega:
 - **No app, com API que já existe no backend v1.7.0:** pedidos de horário (D64), anúncios
