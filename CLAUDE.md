@@ -291,10 +291,10 @@ Congelamento passou (21/11): até a entrega (28/11), só correções. Para lanç
    quadra, agenda e menu (24/11). Faltam a **Pesquisar** e o **chat real** (o print de 24/11
    tinha o aviso "Prévia", de um build com `MOCK_CHAT=true`); ao chegarem, entram numa linha
    nova da grade do README.
-4. **APK final v1.0.0** (`versionCode` 1) pelo EAS, com a chave do Maps. **Só a conta Expo
-   `satiru` (Rafael) compila**: a `slengm4n` (João) recebe "Entity not authorized" no projeto
-   `8c448852...`. Para o João compilar, o Rafael precisa passar o projeto para uma organização e
-   convidá-lo (aí muda o `owner`). Anotar aqui o SHA-1 da keystore (a chave do Maps depende dele).
+4. **APK final v1.0.0** (`versionCode` 1) pelo EAS, com a chave do Maps. O projeto
+   (`8c448852...`) é da **organização Expo `kolae`** desde o PR #14 (`owner: 'kolae'`): compila
+   quem é membro dela (sem ser membro, o EAS responde "Entity not authorized"). Anotar aqui o
+   SHA-1 da keystore (a chave do Maps depende dele).
 5. **Release v1.0.0** (tag já criada em 24/11, release publicada): anexar o APK como
    **`kolae.apk`** para a página de download liberar o botão.
 6. **Página de download** (`site/`, GitHub Pages, branch `feat/download-page`): ativar o Pages
