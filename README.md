@@ -13,8 +13,8 @@ Projeto Integrador da FATEC Ferraz de Vasconcelos. Este repositório é o **app 
 Native + Expo); o **site e a API** ficam em [`Slengm4n/Kolae`](https://github.com/Slengm4n/Kolae),
 e o app consome a API da produção.
 
-🔗 **[Conheça o Kolae](https://kolae.online)** · 📦 **Baixar o APK:** em breve, na página de
-download do Kolae (Android).
+🔗 **[Conheça o Kolae](https://kolae.online)** · 📦 **[Baixar o app para Android](https://thesatiru.github.io/kolae-mobile/)**
+(página de download, com o passo a passo da instalação).
 
 | Entrada | Cadastro | Mapa |
 | :---: | :---: | :---: |
@@ -130,6 +130,12 @@ npx expo lint      # lint
 Pelo EAS, perfil `preview`, com a chave própria do Google Maps para Android. Passo a passo, roteiro
 de teste pelo 4G e como lançar uma versão em **[docs/apk.md](docs/apk.md)**.
 
+### Página de download
+Fica em [`site/`](site/) e é publicada no GitHub Pages pelo workflow
+[`pages.yml`](.github/workflows/pages.yml) a cada mudança nela na `main`. O APK não vai para o
+Git: fica anexado à release como `kolae.apk`, e a página lê a versão, o tamanho e o SHA-256 da
+última release sozinha.
+
 ---
 
 ## 📚 Documentação
@@ -159,6 +165,7 @@ Ficaram de fora da entrega, para não arriscar a estabilidade perto do prazo:
 | :---- | :---- |
 | **Rafael Lana dos Santos** ([@Thesatiru](https://github.com/Thesatiru)) | App mobile |
 | **João Slengman** ([@Slengm4n](https://github.com/Slengm4n)) | Site, API, banco de dados, servidor e deploy; também no app |
+| **Kaue Boscariol** ([@kauebbs](https://github.com/kauebbs)) | Desenvolvimento do Kolae |
 | **Prof. Jeferson Roberto de Lima** | Orientador |
 
 Trabalho desenvolvido na **FATEC Ferraz de Vasconcelos**, 2026.
