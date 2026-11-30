@@ -3,8 +3,9 @@
 Passo a passo do APK de teste e do APK final, pelo EAS (perfil `preview`). A v1 sai **só como
 APK** (decidido em 05/11): sem Play Store nem App Store.
 
-O projeto pertence à conta Expo **`satiru`** (`owner` no `app.config.ts`). Quem roda o build
-precisa estar logado nessa conta (ou ser membro dela, se virar organização).
+O projeto pertence à **organização Expo `kolae`** (`owner` no `app.config.ts`; saiu da conta
+pessoal `satiru` no PR #14). Quem roda o build precisa ser membro dela: sem isso, o EAS responde
+"Entity not authorized". Membros são convidados em expo.dev › organização `kolae` › Members.
 
 ## O que já está pronto no projeto
 
@@ -116,6 +117,8 @@ Assim, o rodapé de Configurações ("Kolae 1.0.1") diz qual APK cada pessoa tem
   workflow `.github/workflows/pages.yml` a cada mudança na `main`.
 - **Uma vez só:** em Settings › Pages, escolher **GitHub Actions** como fonte (quem administra o
   repositório). Depois, Actions › "Página de download" › *Run workflow* publica a primeira vez.
+  Sem isso, o workflow falha em `configure-pages` com **"Get Pages site failed... Not Found"**: o
+  token do Actions não consegue ligar o Pages sozinho.
 - O APK **nunca** vai para o Git (é grande e o GitHub recusa arquivos acima de 100 MB): só na
   release, como `kolae.apk`.
 - Para testar a página no computador: `npx http-server site` e abrir o endereço que ele mostrar.
