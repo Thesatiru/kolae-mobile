@@ -165,6 +165,7 @@ Ficaram de fora da entrega, para não arriscar a estabilidade perto do prazo:
 | :---- | :---- |
 | **Rafael Lana dos Santos** ([@Thesatiru](https://github.com/Thesatiru)) | App mobile |
 | **João Slengman** ([@Slengm4n](https://github.com/Slengm4n)) | Site, API, banco de dados, servidor e deploy; também no app |
+| **Kaue Boscariol** ([@kauebbs](https://github.com/kauebbs)) | Desenvolvimento do Kolae |
 | **Prof. Jeferson Roberto de Lima** | Orientador |
 
 Trabalho desenvolvido na **FATEC Ferraz de Vasconcelos**, 2026.

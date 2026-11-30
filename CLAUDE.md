@@ -298,7 +298,7 @@ Congelamento passou (21/11): até a entrega (28/11), só correções. Para lanç
 5. **Release v1.0.0** (tag já criada em 24/11, release publicada): anexar o APK como
    **`kolae.apk`** para a página de download liberar o botão.
 6. **Página de download** (`site/`, GitHub Pages, branch `feat/download-page`): ativar o Pages
-   em Settings › Pages › GitHub Actions (Rafael) e completar o nome e o GitHub do Kaue na equipe.
+   em Settings › Pages › GitHub Actions (Rafael).
 
 Depois da entrega:
 - **No app, com API que já existe no backend v1.7.0:** pedidos de horário (D64), anúncios

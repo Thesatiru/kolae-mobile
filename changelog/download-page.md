@@ -25,4 +25,5 @@ Branch: `feat/download-page` · Período: 30/11/2026
   "reduzir movimento" (nem depois de tocar), painéis escondidos do leitor de tela quando
   inativos, celular decorativo escondido, link "Pular para o download".
 - Conferida no Edge sem janela em 390 px (celular) e 1366 px: nada passa da largura da tela.
-- Falta: o sobrenome e o GitHub do Kaue.
+- Equipe: João Pedro Slengman (@Slengm4n), Rafael Lana dos Santos (@Thesatiru), Kaue Boscariol
+  (@kauebbs) e o Prof. Jeferson Roberto de Lima (orientador).
